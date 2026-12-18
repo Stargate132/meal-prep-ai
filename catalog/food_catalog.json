@@ -1,0 +1,319 @@
+{
+  "version": 1,
+  "foods": [
+    {
+      "id": "chicken_breast",
+      "name": "Poitrine de poulet",
+      "category": "meat",
+      "aliases": [
+        "poitrine de poulet",
+        "poitrine de poulet désossée",
+        "poulet désossé",
+        "chicken breast",
+        "boneless chicken breast"
+      ],
+      "default_unit": "kg"
+    },
+    {
+      "id": "carrot",
+      "name": "Carotte",
+      "category": "vegetable",
+      "aliases": [
+        "carotte",
+        "carottes",
+        "carottes fraîches",
+        "carrot",
+        "carrots"
+      ],
+      "default_unit": "kg"
+    },
+    {
+      "id": "broccoli",
+      "name": "Brocoli",
+      "category": "vegetable",
+      "aliases": [
+        "brocoli",
+        "brocolis",
+        "brocoli frais",
+        "broccoli"
+      ],
+      "default_unit": "kg"
+    },
+    {
+      "id": "basmati_rice",
+      "name": "Riz basmati",
+      "category": "grain",
+      "aliases": [
+        "riz basmati",
+        "basmati",
+        "basmati rice",
+        "riz blanc à grain long"
+      ],
+      "default_unit": "kg"
+    },
+    {
+      "id": "olive_oil",
+      "name": "Huile d'olive",
+      "category": "oil",
+      "aliases": [
+        "huile d'olive",
+        "huile olive",
+        "olive oil"
+      ],
+      "default_unit": "ml"
+    },
+    {
+      "id": "garlic",
+      "name": "Ail",
+      "category": "vegetable",
+      "aliases": [
+        "ail",
+        "ail frais",
+        "garlic",
+        "fresh garlic"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "black_pepper",
+      "name": "Poivre noir",
+      "category": "spice",
+      "aliases": [
+        "poivre",
+        "poivre noir",
+        "black pepper"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "salt",
+      "name": "Sel",
+      "category": "seasoning",
+      "aliases": [
+        "sel",
+        "sel de table",
+        "table salt",
+        "salt"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "green_onion",
+      "name": "Oignon vert",
+      "category": "vegetable",
+      "aliases": [
+        "ciboule",
+        "oignon vert",
+        "oignons verts",
+        "green onion",
+        "spring onion",
+        "scallion"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "chives",
+      "name": "Ciboulette",
+      "category": "herb",
+      "aliases": [
+        "ciboulette",
+        "chives"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "cumin_moulu",
+      "name": "Cumin moulu",
+      "category": "spice",
+      "aliases": [
+        "Cumin moulu"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "coriandre_moulue",
+      "name": "Coriandre moulue",
+      "category": "spice",
+      "aliases": [
+        "Coriandre moulue"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "gingembre_frais",
+      "name": "gingembre frais",
+      "category": "other",
+      "aliases": [
+        "gingembre frais"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "quinoa",
+      "name": "Quinoa",
+      "category": "other",
+      "aliases": [
+        "Quinoa"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "celeri",
+      "name": "Céleri",
+      "category": "other",
+      "aliases": [
+        "Céleri"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "beurre",
+      "name": "Beurre",
+      "category": "other",
+      "aliases": [
+        "Beurre"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "poivron_rouge",
+      "name": "Poivron rouge",
+      "category": "other",
+      "aliases": [
+        "Poivron rouge"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "poulet_hache",
+      "name": "poulet hache",
+      "category": "meat",
+      "aliases": [
+        "poulet hache"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "boeuf_hache",
+      "name": "boeuf hache",
+      "category": "meat",
+      "aliases": [
+        "boeuf hache"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "riz_blanc",
+      "name": "riz blanc",
+      "category": "grain",
+      "aliases": [
+        "riz blanc"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "oignons",
+      "name": "oignons",
+      "category": "other",
+      "aliases": [
+        "oignons"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "pommes_de_terre",
+      "name": "pommes de terre",
+      "category": "other",
+      "aliases": [
+        "pommes de terre"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "poireaux",
+      "name": "poireaux",
+      "category": "other",
+      "aliases": [],
+      "default_unit": "g"
+    },
+    {
+      "id": "oignons_rouges",
+      "name": "oignons rouges",
+      "category": "other",
+      "aliases": [],
+      "default_unit": "g"
+    },
+    {
+      "id": "tomates",
+      "name": "tomates",
+      "category": "other",
+      "aliases": [],
+      "default_unit": "g"
+    },
+    {
+      "id": "b_uf_hache",
+      "name": "bœuf haché",
+      "category": "other",
+      "aliases": [],
+      "default_unit": "g"
+    },
+    {
+      "id": "epices_sel_poivre_paprika_cumin",
+      "name": "épices (sel, poivre, paprika, cumin)",
+      "category": "other",
+      "aliases": [],
+      "default_unit": "g",
+      "without_cnf": [
+        "dry"
+      ]
+    },
+    {
+      "id": "poulet",
+      "name": "poulet",
+      "category": "other",
+      "aliases": [
+        "Poitrine de poulet désossée sans peau"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "oignon",
+      "name": "Oignon",
+      "category": "other",
+      "aliases": [
+        "Oignon"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "gingembre",
+      "name": "Gingembre",
+      "category": "other",
+      "aliases": [
+        "Gingembre"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "cumin_en_poudre",
+      "name": "Cumin en poudre",
+      "category": "other",
+      "aliases": [],
+      "default_unit": "g"
+    },
+    {
+      "id": "tofu",
+      "name": "Tofu",
+      "category": "other",
+      "aliases": [],
+      "default_unit": "g"
+    },
+    {
+      "id": "huile_de_sesame",
+      "name": "Huile de sésame",
+      "category": "other",
+      "aliases": [],
+      "default_unit": "g"
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+    "version": 1,
+    "mappings": {
+        "chicken_breast": {
+            "source": "CNF",
+            "food_code": "565",
+            "description": "Poulet à griller, viande seulement, cru",
+            "state": "raw",
+            "is_approximation": true,
+            "verified": true
+        },
+        "basmati_rice": {
+            "source": "CNF",
+            "food_code": "4471",
+            "description": "Riz blanc, grain long, ordinaire, sec",
+            "state": "dry",
+            "is_approximation": true,
+            "verified": true
+        },
+        "carrot": {
+            "source": "CNF",
+            "food_code": "2380",
+            "description": "Carotte, crue",
+            "state": "raw",
+            "is_approximation": false,
+            "verified": true
+        },
+        "broccoli": {
+            "source": "CNF",
+            "food_code": "2374",
+            "description": "Brocoli, cru",
+            "state": "raw",
+            "is_approximation": false,
+            "verified": true
+        },
+        "olive_oil": {
+            "source": "CNF",
+            "food_code": "422",
+            "description": "Huile végétale, olive",
+            "state": "raw",
+            "is_approximation": false,
+            "verified": true
+        },
+        "garlic": {
+            "source": "CNF",
+            "food_code": "2394",
+            "description": "Ail, cru",
+            "state": "raw",
+            "is_approximation": false,
+            "verified": true
+        },
+        "black_pepper": {
+            "source": "CNF",
+            "food_code": "198",
+            "description": "Épices, poivre, noir",
+            "state": "raw",
+            "is_approximation": false,
+            "verified": true
+        },
+        "green_onion": {
+            "source": "CNF",
+            "food_code": "2144",
+            "description": "Oignon, vert (inclus le bout et le bulbe), cru",
+            "state": "raw",
+            "is_approximation": false,
+            "verified": true
+        },
+        "chives": {
+            "source": "CNF",
+            "food_code": "2059",
+            "description": "Ciboulette, crue",
+            "state": "raw",
+            "is_approximation": false,
+            "verified": true
+        },
+        "gingembre_frais": {
+            "source": "CNF",
+            "food_code": "2091",
+            "description": "Gingembre, racine, crue",
+            "state": "raw",
+            "is_approximation": false,
+            "verified": true
+        },
+        "quinoa": {
+            "source": "CNF",
+            "food_code": "4495",
+            "description": "Grains céréaliers, quinoa, sec",
+            "state": "dry",
+            "is_approximation": false,
+            "verified": true
+        },
+        "poivron_rouge": {
+            "source": "CNF",
+            "food_code": "2484",
+            "description": "Poivron rouge, cru",
+            "state": "raw",
+            "is_approximation": false,
+            "verified": true
+        },
+        "beurre": {
+            "source": "CNF",
+            "food_code": "92",
+            "description": "Beurre, sans sel",
+            "state": "raw",
+            "is_approximation": true,
+            "verified": true
+        },
+        "salt": {
+            "source": "CNF",
+            "food_code": "214",
+            "description": "Sel, table",
+            "state": "raw",
+            "match_type": "preferred",
+            "is_approximation": false,
+            "verified": true,
+            "auto_accepted": true,
+            "resolution_method": "verified_preferred_code",
+            "match_score": 1000
+        },
+        "poulet_hache": {
+            "source": "CNF",
+            "food_code": "918",
+            "description": "Poulet, haché, maigre, cru",
+            "state": "raw",
+            "match_type": "preferred",
+            "is_approximation": false,
+            "verified": true,
+            "auto_accepted": true,
+            "resolution_method": "verified_preferred_code",
+            "match_score": 1000
+        },
+        "boeuf_hache": {
+            "source": "CNF",
+            "food_code": "2683",
+            "description": "Boeuf, haché, maigre, cru",
+            "state": "raw",
+            "match_type": "preferred",
+            "is_approximation": false,
+            "verified": true,
+            "auto_accepted": true,
+            "resolution_method": "verified_preferred_code",
+            "match_score": 1000
+        },
+        "riz_blanc": {
+            "source": "CNF",
+            "food_code": "4471",
+            "description": "Grains céréaliers, riz blanc, grain long, ordinaire, sec",
+            "state": "dry",
+            "match_type": "preferred",
+            "is_approximation": false,
+            "verified": true,
+            "auto_accepted": true,
+            "resolution_method": "verified_preferred_code",
+            "match_score": 1000
+        },
+        "oignons": {
+            "source": "CNF",
+            "food_code": "2401",
+            "description": "Oignon, cru",
+            "state": "raw",
+            "match_type": "preferred",
+            "is_approximation": false,
+            "verified": true,
+            "auto_accepted": true,
+            "resolution_method": "verified_preferred_code",
+            "match_score": 1000
+        },
+        "pommes_de_terre": {
+            "source": "CNF",
+            "food_code": "2417",
+            "description": "Pomme de terre, chair, crue",
+            "state": "raw",
+            "match_type": "preferred",
+            "is_approximation": false,
+            "verified": true,
+            "auto_accepted": true,
+            "resolution_method": "verified_preferred_code",
+            "match_score": 1000
+        },
+        "poireaux": {
+            "source": "CNF",
+            "food_code": "2396",
+            "description": "Poireaux (bulbe et portion inférieure), crus",
+            "state": "raw",
+            "match_type": "manually_verified",
+            "is_approximation": false,
+            "verified": true,
+            "auto_accepted": false,
+            "resolution_method": "user_validation"
+        },
+        "oignons_rouges": {
+            "source": "CNF",
+            "food_code": "2401",
+            "description": "Oignon, cru",
+            "state": "raw",
+            "match_type": "manually_verified",
+            "is_approximation": false,
+            "verified": true,
+            "auto_accepted": false,
+            "resolution_method": "user_validation"
+        },
+        "tomates": {
+            "source": "CNF",
+            "food_code": "2460",
+            "description": "Tomate, rouge, mûre, crue, moyenne durant toute l'année",
+            "state": "raw",
+            "match_type": "manually_verified",
+            "is_approximation": false,
+            "verified": true,
+            "auto_accepted": false,
+            "resolution_method": "user_validation"
+        },
+        "b_uf_hache": {
+            "source": "CNF",
+            "food_code": "4996",
+            "description": "Boeuf, haché, extra maigre, cru",
+            "state": "raw",
+            "match_type": "manually_verified",
+            "is_approximation": false,
+            "verified": true,
+            "auto_accepted": false,
+            "resolution_method": "user_validation"
+        },
+        "poulet": {
+            "source": "CNF",
+            "food_code": "841",
+            "description": "Poulet à griller, poitrine, sans la peau, désossée, viande, crue",
+            "state": "raw",
+            "match_type": "manually_verified",
+            "is_approximation": false,
+            "verified": true,
+            "auto_accepted": false,
+            "resolution_method": "user_validation"
+        },
+        "oignon": {
+            "source": "CNF",
+            "food_code": "2401",
+            "description": "Oignon, cru",
+            "state": "raw",
+            "match_type": "preferred",
+            "is_approximation": false,
+            "verified": true,
+            "auto_accepted": true,
+            "resolution_method": "verified_preferred_code",
+            "match_score": 1000
+        },
+        "gingembre": {
+            "source": "CNF",
+            "food_code": "2091",
+            "description": "Gingembre, racine, crue",
+            "state": "raw",
+            "match_type": "preferred",
+            "is_approximation": false,
+            "verified": true,
+            "auto_accepted": true,
+            "resolution_method": "verified_preferred_code",
+            "match_score": 1000
+        },
+        "cumin_en_poudre": {
+            "source": "CNF",
+            "food_code": "182",
+            "description": "Épices, cumin, graines",
+            "state": "raw",
+            "match_type": "manually_verified",
+            "is_approximation": false,
+            "verified": true,
+            "auto_accepted": false,
+            "resolution_method": "user_validation"
+        },
+        "tofu": {
+            "source": "CNF",
+            "food_code": "7772",
+            "description": "Tofu, soyeux, réfrigéré",
+            "state": "raw",
+            "match_type": "manually_verified",
+            "is_approximation": false,
+            "verified": true,
+            "auto_accepted": false,
+            "resolution_method": "user_validation"
+        },
+        "huile_de_sesame": {
+            "source": "CNF",
+            "food_code": "424",
+            "description": "Huile végétale, sésame",
+            "state": "dry",
+            "match_type": "manually_verified",
+            "is_approximation": false,
+            "verified": true,
+            "auto_accepted": false,
+            "resolution_method": "user_validation"
+        }
+    }
+}

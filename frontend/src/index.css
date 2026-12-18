@@ -1,0 +1,44 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+:root[data-theme="dark"] {
+  --page: #101018;
+  --surface: #1c1c2a;
+  --line: #39384c;
+  --ink: #f2f0fc;
+  --muted: #b9b7cb;
+  --accent: #c4acff;
+  --tint: #32284c;
+  --positive: #77e0b9;
+  --positive-bg: #163832;
+  --warning: #ffc37f;
+  --warning-bg: #402e23;
+  --negative: #ff9d9d;
+  --negative-bg: #46242f;
+}
+
+[data-theme="dark"] .main :is(input:not([type="checkbox"], [type="radio"]), textarea, select) {
+  background: #14141f;
+  color: var(--ink);
+  border-color: #54516a;
+}
+[data-theme="dark"] .main ::placeholder { color: #a39fb8; }
+[data-theme="dark"] .profile-editor { background: var(--surface); }
+[data-theme="dark"] .main a:not(.feature-card) { color: var(--accent); }
+[data-theme="dark"] .feature-card:hover { border-color: var(--accent); }
+[data-theme="dark"] :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+  background: var(--page, #f7f7fb);
+  color: var(--ink, #202033);
+}
+
+button, textarea {
+  font: inherit;
+}
